@@ -1,0 +1,17 @@
+id = "zed-highlight-typescript"
+name = "Highlight TypeScript"
+description = "Enhances import syntax highlighting for JavaScript, TypeScript, and TSX by exposing granular Tree-sitter captures."
+version = "0.1.0"
+schema_version = 1
+authors = ["ZeinosNSB <zeinosnsb@gmail.com>"]
+repository = "https://github.com/ZeinosNSB/zed-highlight-typescript"
+
+[grammars.typescript]
+repository = "https://github.com/zed-industries/tree-sitter-typescript"
+commit = "e2c53597d6a5d9cf7bbe8dccde576fe1e46c5899"
+path = "typescript"
+
+[grammars.tsx]
+repository = "https://github.com/zed-industries/tree-sitter-typescript"
+commit = "e2c53597d6a5d9cf7bbe8dccde576fe1e46c5899"
+path = "tsx"
